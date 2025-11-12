@@ -99,7 +99,7 @@ _Assumptions_
 - Header uses a full‑bleed space‑filling background image with large title set in Amaranth.
 - Touch users can swipe the carousel track where native scrolling is available.
 
-_[NEEDS CLARIFICATION: Card "voir plus" behavior—opens details on same page, new page, or modal? Default assumption: navigates to a detail page in same tab.]_
+CTA Behavior: The "voir plus" link navigates to a dedicated detail page in the same tab, enabling deep linking and SEO while keeping interaction simple.
 
 ### Key Entities (include if feature involves data)
 
