@@ -1,24 +1,34 @@
 // Simplify / Refactorize this function
+const typeDiscountRates = {
+  1: 1,
+  2: 0.9,
+  3: 0.7,
+  4: 0.5,
+};
+
+const MAX_ADDITIONAL_DISCOUNT = 5 / 100;
+
 const calculateDiscount = (amount, type, years) => {
-    result = 0
-    disc = (years > 5) ? 5 / 100 : years / 100;
-    if (type === 1) {
-        result = amount
-    }
-    else if (type === 2) {
-        result = (amount - (0.1 * amount)) - disc * (amount - (0.1 * amount));
-    }
-    else if (type === 3) {
-        result = (0.7 * amount) - disc * (0.7 * amount);
-    }
-    else if (type === 4) {
-        result = (amount - (0.5 * amount)) - disc * (amount - (0.5 * amount));
-    }
-    return result;
-}
+  const discountRate = typeDiscountRates[type];
+  if (!discountRate) {
+    return amount;
+  }
+  const baseAmount = amount * discountRate;
+  const additionalDiscount = Math.min(MAX_ADDITIONAL_DISCOUNT, years / 100);
+  return baseAmount * (1 - additionalDiscount);
+};
 
 const assert = (expected, actual) => {
-    if (expected !== actual)
-        console.warn(`${actual} is not equal to ${expected}`);
-}
+  if (expected !== actual)
+    console.warn(`${actual} is not equal to ${expected}`);
+};
+assert(100, calculateDiscount(100, 1, 0));
 assert(99, calculateDiscount(100, 1, 1));
+assert(90, calculateDiscount(100, 2, 0));
+assert(89.1, calculateDiscount(100, 2, 1));
+assert(69.3, calculateDiscount(100, 3, 1));
+assert(49.5, calculateDiscount(100, 4, 1));
+assert(48.5, calculateDiscount(100, 4, 3));
+assert(47.5, calculateDiscount(100, 4, 10));
+assert(47.5, calculateDiscount(100, 4, 20));
+assert(100, calculateDiscount(100, 5, 1));
