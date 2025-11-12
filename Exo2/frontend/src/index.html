@@ -1,0 +1,531 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>The Galactic Center</title>
+    <meta
+      name="description"
+      content="Maquette HTML de The Galactic Center avec navigation sticky et carrousels accessibles."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Amaranth:wght@400;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles/main.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Aller au contenu</a>
+    <header class="hero" role="banner">
+      <div class="hero__bg" aria-hidden="true"></div>
+      <div class="hero__inner">
+        <h1 class="hero__title">The Galactic Center</h1>
+      </div>
+      <nav class="nav" aria-label="Navigation principale">
+        <ul class="nav__list">
+          <li class="nav__item">
+            <a class="nav__link" href="#carousel1">Carrousel</a>
+          </li>
+          <li class="nav__item">
+            <a class="nav__link" href="#carousel2">Carrousel 2</a>
+          </li>
+          <li class="nav__item">
+            <a class="nav__link" href="#footer">Footer</a>
+          </li>
+        </ul>
+        <span class="nav__indicator" aria-hidden="true"></span>
+      </nav>
+    </header>
+
+    <main id="main" class="page" role="main">
+      <section class="section" id="carousel1" aria-labelledby="carousel1-title">
+        <div class="container">
+          <h2 class="section__title" id="carousel1-title">
+            Carrousel - vignette simple
+          </h2>
+          <div
+            class="carousel"
+            aria-roledescription="carousel"
+            aria-label="Objets célestes - série 1"
+          >
+            <button
+              class="carousel__control carousel__control--prev"
+              aria-label="Voir les éléments précédents"
+              data-target="carousel1-track"
+              hidden
+              tabindex="-1"
+            >
+              <svg
+                width="24"
+                height="24"
+                viewBox="0 0 24 24"
+                aria-hidden="true"
+              >
+                <path
+                  d="M15 18l-6-6 6-6"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                />
+              </svg>
+            </button>
+            <div class="carousel__viewport" id="carousel1-track" tabindex="0">
+              <div class="carousel__track">
+                <!-- 6 cartes minimum -->
+                <article class="card">
+                  <picture>
+                    <source
+                      media="(max-width: 600px)"
+                      srcset="
+                        https://images.unsplash.com/photo-1462331940025-496dfbfc7564?w=640&auto=format&fit=crop&q=60
+                      "
+                    />
+                    <img
+                      class="card__img"
+                      src="https://images.unsplash.com/photo-1446776811953-b23d57bd21aa?w=480&auto=format&fit=crop&q=60"
+                      alt="Lune en quartier"
+                      loading="lazy"
+                      decoding="async"
+                    />
+                  </picture>
+                  <div class="card__body">
+                    <h3 class="card__title">Blue Supergiant Star</h3>
+                    <p class="card__meta">Star</p>
+                    <p class="card__text">
+                      Une étoile supergéante bleue est une étoile massive,
+                      chaude et très lumineuse.
+                    </p>
+                    <a class="card__cta" href="#">voir plus</a>
+                  </div>
+                </article>
+
+                <article class="card">
+                  <picture>
+                    <source
+                      media="(max-width: 600px)"
+                      srcset="
+                        https://images.unsplash.com/photo-1444703686981-a3abbc4d4fe3?w=640&auto=format&fit=crop&q=60
+                      "
+                    />
+                    <img
+                      class="card__img"
+                      src="https://images.unsplash.com/photo-1462332420958-a05d1e002413?w=480&auto=format&fit=crop&q=60"
+                      alt="Voie lactée"
+                      loading="lazy"
+                      decoding="async"
+                    />
+                  </picture>
+                  <div class="card__body">
+                    <h3 class="card__title">Milky Way</h3>
+                    <p class="card__meta">Galaxy</p>
+                    <p class="card__text">
+                      Notre galaxie, contenant le Système solaire et des
+                      centaines de milliards d'étoiles.
+                    </p>
+                    <a class="card__cta" href="#">voir plus</a>
+                  </div>
+                </article>
+
+                <article class="card">
+                  <picture>
+                    <source
+                      media="(max-width: 600px)"
+                      srcset="
+                        https://images.unsplash.com/photo-1447433819943-74a20887a81e?w=640&auto=format&fit=crop&q=60
+                      "
+                    />
+                    <img
+                      class="card__img"
+                      src="https://images.unsplash.com/photo-1447433819943-74a20887a81e?w=480&auto=format&fit=crop&q=60"
+                      alt="Trou noir supermassif"
+                      loading="lazy"
+                      decoding="async"
+                    />
+                  </picture>
+                  <div class="card__body">
+                    <h3 class="card__title">Supermassive Black Hole</h3>
+                    <p class="card__meta">Black hole</p>
+                    <p class="card__text">
+                      Le plus grand type de trou noir, des millions à des
+                      milliards de masses solaires.
+                    </p>
+                    <a class="card__cta" href="#">voir plus</a>
+                  </div>
+                </article>
+
+                <article class="card">
+                  <picture>
+                    <source
+                      media="(max-width: 600px)"
+                      srcset="
+                        https://images.unsplash.com/photo-1435224654926-ecc9f7fa028c?w=640&auto=format&fit=crop&q=60
+                      "
+                    />
+                    <img
+                      class="card__img"
+                      src="https://images.unsplash.com/photo-1435224654926-ecc9f7fa028c?w=480&auto=format&fit=crop&q=60"
+                      alt="Lune"
+                      loading="lazy"
+                      decoding="async"
+                    />
+                  </picture>
+                  <div class="card__body">
+                    <h3 class="card__title">Blue Supergiant Star</h3>
+                    <p class="card__meta">Star</p>
+                    <p class="card__text">
+                      Très chaude, très lumineuse, spectre B0 ou plus tôt.
+                    </p>
+                    <a class="card__cta" href="#">voir plus</a>
+                  </div>
+                </article>
+
+                <article class="card">
+                  <picture>
+                    <source
+                      media="(max-width: 600px)"
+                      srcset="
+                        https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?w=640&auto=format&fit=crop&q=60
+                      "
+                    />
+                    <img
+                      class="card__img"
+                      src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?w=480&auto=format&fit=crop&q=60"
+                      alt="Ciel étoilé"
+                      loading="lazy"
+                      decoding="async"
+                    />
+                  </picture>
+                  <div class="card__body">
+                    <h3 class="card__title">Milky Way</h3>
+                    <p class="card__meta">Galaxy</p>
+                    <p class="card__text">
+                      La galaxie qui contient notre Système solaire.
+                    </p>
+                    <a class="card__cta" href="#">voir plus</a>
+                  </div>
+                </article>
+
+                <article class="card">
+                  <picture>
+                    <source
+                      media="(max-width: 600px)"
+                      srcset="
+                        https://images.unsplash.com/photo-1447433819943-74a20887a81e?w=640&auto=format&fit=crop&q=60
+                      "
+                    />
+                    <img
+                      class="card__img"
+                      src="https://images.unsplash.com/photo-1447433819943-74a20887a81e?w=480&auto=format&fit=crop&q=60"
+                      alt="Nébuleuse"
+                      loading="lazy"
+                      decoding="async"
+                    />
+                  </picture>
+                  <div class="card__body">
+                    <h3 class="card__title">Nebula</h3>
+                    <p class="card__meta">Gas cloud</p>
+                    <p class="card__text">
+                      Un vaste nuage de gaz et de poussière interstellaires.
+                    </p>
+                    <a class="card__cta" href="#">voir plus</a>
+                  </div>
+                </article>
+              </div>
+            </div>
+            <button
+              class="carousel__control carousel__control--next"
+              aria-label="Voir les éléments suivants"
+              data-target="carousel1-track"
+              tabindex="-1"
+            >
+              <svg
+                width="24"
+                height="24"
+                viewBox="0 0 24 24"
+                aria-hidden="true"
+              >
+                <path
+                  d="M9 6l6 6-6 6"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                />
+              </svg>
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="carousel2" aria-labelledby="carousel2-title">
+        <div class="container">
+          <h2 class="section__title" id="carousel2-title">
+            Carrousel - vignette simple
+          </h2>
+          <div
+            class="carousel"
+            aria-roledescription="carousel"
+            aria-label="Objets célestes - série 2"
+          >
+            <button
+              class="carousel__control carousel__control--prev"
+              aria-label="Voir les éléments précédents"
+              data-target="carousel1-track"
+              hidden
+              tabindex="-1"
+            >
+              <svg
+                width="24"
+                height="24"
+                viewBox="0 0 24 24"
+                aria-hidden="true"
+              >
+                <path
+                  d="M15 18l-6-6 6-6"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                />
+              </svg>
+            </button>
+            <div class="carousel__viewport" id="carousel1-track" tabindex="0">
+              <div class="carousel__track">
+                <!-- 6 cartes minimum -->
+                <article class="card">
+                  <picture>
+                    <source
+                      media="(max-width: 600px)"
+                      srcset="
+                        https://images.unsplash.com/photo-1462331940025-496dfbfc7564?w=640&auto=format&fit=crop&q=60
+                      "
+                    />
+                    <img
+                      class="card__img"
+                      src="https://images.unsplash.com/photo-1446776811953-b23d57bd21aa?w=480&auto=format&fit=crop&q=60"
+                      alt="Lune en quartier"
+                      loading="lazy"
+                      decoding="async"
+                    />
+                  </picture>
+                  <div class="card__body">
+                    <h3 class="card__title">Blue Supergiant Star</h3>
+                    <p class="card__meta">Star</p>
+                    <p class="card__text">
+                      Une étoile supergéante bleue est une étoile massive,
+                      chaude et très lumineuse.
+                    </p>
+                    <a class="card__cta" href="#">voir plus</a>
+                  </div>
+                </article>
+
+                <article class="card">
+                  <picture>
+                    <source
+                      media="(max-width: 600px)"
+                      srcset="
+                        https://images.unsplash.com/photo-1444703686981-a3abbc4d4fe3?w=640&auto=format&fit=crop&q=60
+                      "
+                    />
+                    <img
+                      class="card__img"
+                      src="https://images.unsplash.com/photo-1462332420958-a05d1e002413?w=480&auto=format&fit=crop&q=60"
+                      alt="Voie lactée"
+                      loading="lazy"
+                      decoding="async"
+                    />
+                  </picture>
+                  <div class="card__body">
+                    <h3 class="card__title">Milky Way</h3>
+                    <p class="card__meta">Galaxy</p>
+                    <p class="card__text">
+                      Notre galaxie, contenant le Système solaire et des
+                      centaines de milliards d'étoiles.
+                    </p>
+                    <a class="card__cta" href="#">voir plus</a>
+                  </div>
+                </article>
+
+                <article class="card">
+                  <picture>
+                    <source
+                      media="(max-width: 600px)"
+                      srcset="
+                        https://images.unsplash.com/photo-1447433819943-74a20887a81e?w=640&auto=format&fit=crop&q=60
+                      "
+                    />
+                    <img
+                      class="card__img"
+                      src="https://images.unsplash.com/photo-1447433819943-74a20887a81e?w=480&auto=format&fit=crop&q=60"
+                      alt="Trou noir supermassif"
+                      loading="lazy"
+                      decoding="async"
+                    />
+                  </picture>
+                  <div class="card__body">
+                    <h3 class="card__title">Supermassive Black Hole</h3>
+                    <p class="card__meta">Black hole</p>
+                    <p class="card__text">
+                      Le plus grand type de trou noir, des millions à des
+                      milliards de masses solaires.
+                    </p>
+                    <a class="card__cta" href="#">voir plus</a>
+                  </div>
+                </article>
+
+                <article class="card">
+                  <picture>
+                    <source
+                      media="(max-width: 600px)"
+                      srcset="
+                        https://images.unsplash.com/photo-1435224654926-ecc9f7fa028c?w=640&auto=format&fit=crop&q=60
+                      "
+                    />
+                    <img
+                      class="card__img"
+                      src="https://images.unsplash.com/photo-1435224654926-ecc9f7fa028c?w=480&auto=format&fit=crop&q=60"
+                      alt="Lune"
+                      loading="lazy"
+                      decoding="async"
+                    />
+                  </picture>
+                  <div class="card__body">
+                    <h3 class="card__title">Blue Supergiant Star</h3>
+                    <p class="card__meta">Star</p>
+                    <p class="card__text">
+                      Très chaude, très lumineuse, spectre B0 ou plus tôt.
+                    </p>
+                    <a class="card__cta" href="#">voir plus</a>
+                  </div>
+                </article>
+
+                <article class="card">
+                  <picture>
+                    <source
+                      media="(max-width: 600px)"
+                      srcset="
+                        https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?w=640&auto=format&fit=crop&q=60
+                      "
+                    />
+                    <img
+                      class="card__img"
+                      src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?w=480&auto=format&fit=crop&q=60"
+                      alt="Ciel étoilé"
+                      loading="lazy"
+                      decoding="async"
+                    />
+                  </picture>
+                  <div class="card__body">
+                    <h3 class="card__title">Milky Way</h3>
+                    <p class="card__meta">Galaxy</p>
+                    <p class="card__text">
+                      La galaxie qui contient notre Système solaire.
+                    </p>
+                    <a class="card__cta" href="#">voir plus</a>
+                  </div>
+                </article>
+
+                <article class="card">
+                  <picture>
+                    <source
+                      media="(max-width: 600px)"
+                      srcset="
+                        https://images.unsplash.com/photo-1447433819943-74a20887a81e?w=640&auto=format&fit=crop&q=60
+                      "
+                    />
+                    <img
+                      class="card__img"
+                      src="https://images.unsplash.com/photo-1447433819943-74a20887a81e?w=480&auto=format&fit=crop&q=60"
+                      alt="Nébuleuse"
+                      loading="lazy"
+                      decoding="async"
+                    />
+                  </picture>
+                  <div class="card__body">
+                    <h3 class="card__title">Nebula</h3>
+                    <p class="card__meta">Gas cloud</p>
+                    <p class="card__text">
+                      Un vaste nuage de gaz et de poussière interstellaires.
+                    </p>
+                    <a class="card__cta" href="#">voir plus</a>
+                  </div>
+                </article>
+              </div>
+            </div>
+            <button
+              class="carousel__control carousel__control--next"
+              aria-label="Voir les éléments suivants"
+              data-target="carousel1-track"
+              tabindex="-1"
+            >
+              <svg
+                width="24"
+                height="24"
+                viewBox="0 0 24 24"
+                aria-hidden="true"
+              >
+                <path
+                  d="M9 6l6 6-6 6"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                />
+              </svg>
+            </button>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer id="footer" class="footer" role="contentinfo">
+      <div class="container footer__grid">
+        <section class="footer__col" aria-labelledby="services-title">
+          <h2 id="services-title" class="footer__title">Services</h2>
+          <ul class="footer__list">
+            <li><a href="#">L'Empire</a></li>
+            <li><a href="#">Stromtrooper</a></li>
+            <li><a href="#">Premier Ordre</a></li>
+          </ul>
+        </section>
+        <section class="footer__col" aria-labelledby="about-title">
+          <h2 id="about-title" class="footer__title">About</h2>
+          <ul class="footer__list">
+            <li><a href="#">Anciens Officiers impériaux</a></li>
+            <li><a href="#">Les journées portes ouvertes</a></li>
+            <li><a href="#">L'empire recrute</a></li>
+          </ul>
+        </section>
+        <section class="footer__col" aria-labelledby="center-title">
+          <h2 id="center-title" class="footer__title">The Galactic center</h2>
+          <p class="footer__text">
+            Plus de 30 ans après la bataille d'Endor, nous avons su consolider
+            nos forces afin de retrouver notre gloire...
+          </p>
+          <ul class="footer__social" aria-label="Réseaux sociaux">
+            <li>
+              <a aria-label="Facebook" href="#" title="Facebook">&#x1F5E8;</a>
+            </li>
+            <li>
+              <a aria-label="Twitter" href="#" title="Twitter">&#x1F426;</a>
+            </li>
+            <li>
+              <a aria-label="GitHub" href="#" title="GitHub">&#x1F5C3;</a>
+            </li>
+            <li><a aria-label="RSS" href="#" title="RSS">&#x1F4E8;</a></li>
+          </ul>
+          <p class="footer__copyright">The Galactic center © 2025</p>
+        </section>
+      </div>
+    </footer>
+
+    <script src="scripts/main.js" defer></script>
+  </body>
+</html>

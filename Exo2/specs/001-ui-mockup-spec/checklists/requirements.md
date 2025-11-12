@@ -13,7 +13,7 @@
 
 ## Requirement Completeness
 
-- [ ] No [NEEDS CLARIFICATION] markers remain
+- [x] No [NEEDS CLARIFICATION] markers remain
 - [x] Requirements are testable and unambiguous
 - [x] Success criteria are measurable
 - [x] Success criteria are technology-agnostic (no implementation details)
@@ -35,6 +35,4 @@
 
 ### Validation Findings
 
-- Failing item: "No [NEEDS CLARIFICATION] markers remain".
-  - Quote: "_[NEEDS CLARIFICATION: Card \"voir plus\" behavior—opens details on same page, new page, or modal? Default assumption: navigates to a detail page in same tab.]_"
-  - Proposed resolution: Confirm desired behavior. If unspecified, proceed with same-tab navigation to a detail page.
+- All items pass. CTA behavior defined as same‑tab navigation to a dedicated detail page.
