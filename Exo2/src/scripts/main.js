@@ -1,6 +1,5 @@
 (function () {
   "use strict";
-  const indicator = document.querySelector(".nav__indicator");
   const links = Array.from(document.querySelectorAll(".nav__link"));
   const sections = links
     .map((a) => document.querySelector(a.getAttribute("href")))
@@ -15,12 +14,6 @@
           links.forEach((l) =>
             l.classList.toggle("is-active", l.getAttribute("href") === id)
           );
-          // simple indicator width/position
-          const active = document.querySelector(".nav__link.is-active");
-          if (active && indicator) {
-            indicator.style.width = `${active.offsetWidth}px`;
-            indicator.style.transform = `translateX(${active.offsetLeft}px)`;
-          }
         }
       });
     },

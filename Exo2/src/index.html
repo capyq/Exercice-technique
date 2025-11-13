@@ -14,31 +14,22 @@
       href="https://fonts.googleapis.com/css2?family=Amaranth:wght@400;700&display=swap"
       rel="stylesheet"
     />
+
     <link rel="stylesheet" href="styles/main.css" />
   </head>
   <body>
     <a class="skip-link" href="#main">Aller au contenu</a>
-    <header class="hero" role="banner">
-      <div class="hero__bg" aria-hidden="true"></div>
-      <div class="hero__inner">
-        <h1 class="hero__title">The Galactic Center</h1>
+    <header id="header" class="header" role="banner">
+      <div class="header__bg" aria-hidden="true"></div>
+      <div class="header__inner">
+        <h1 class="header__title">The Galactic Center</h1>
       </div>
-      <nav class="nav" aria-label="Navigation principale">
-        <ul class="nav__list">
-          <li class="nav__item">
-            <a class="nav__link" href="#carousel1">Carrousel</a>
-          </li>
-          <li class="nav__item">
-            <a class="nav__link" href="#carousel2">Carrousel 2</a>
-          </li>
-          <li class="nav__item">
-            <a class="nav__link" href="#footer">Footer</a>
-          </li>
-        </ul>
-        <span class="nav__indicator" aria-hidden="true"></span>
-      </nav>
     </header>
-
+    <nav class="nav" aria-label="Navigation principale">
+      <a class="nav__link" href="#carousel1">Carrousel</a>
+      <a class="nav__link" href="#carousel2">Carrousel 2</a>
+      <a class="nav__link nav__link--right" href="#footer">Footer</a>
+    </nav>
     <main id="main" class="page" role="main">
       <section class="section" id="carousel1" aria-labelledby="carousel1-title">
         <div class="container">
@@ -58,8 +49,8 @@
               tabindex="-1"
             >
               <svg
-                width="24"
-                height="24"
+                width="48"
+                height="48"
                 viewBox="0 0 24 24"
                 aria-hidden="true"
               >
@@ -81,7 +72,7 @@
                     <source
                       media="(max-width: 600px)"
                       srcset="
-                        https://images.unsplash.com/photo-1462331940025-496dfbfc7564?w=640&auto=format&fit=crop&q=60
+                        https://images.unsplash.com/photo-1446776811953-b23d57bd21aa?w=640&auto=format&fit=crop&q=60
                       "
                     />
                     <img
@@ -94,7 +85,7 @@
                   </picture>
                   <div class="card__body">
                     <h3 class="card__title">Blue Supergiant Star</h3>
-                    <p class="card__meta">Star</p>
+                    <p class="card__meta star">Star</p>
                     <p class="card__text">
                       Une étoile supergéante bleue est une étoile massive,
                       chaude et très lumineuse.
@@ -108,7 +99,7 @@
                     <source
                       media="(max-width: 600px)"
                       srcset="
-                        https://images.unsplash.com/photo-1444703686981-a3abbc4d4fe3?w=640&auto=format&fit=crop&q=60
+                        https://images.unsplash.com/photo-1462332420958-a05d1e002413?w=640&auto=format&fit=crop&q=60
                       "
                     />
                     <img
@@ -121,7 +112,7 @@
                   </picture>
                   <div class="card__body">
                     <h3 class="card__title">Milky Way</h3>
-                    <p class="card__meta">Galaxy</p>
+                    <p class="card__meta galaxy">Galaxy</p>
                     <p class="card__text">
                       Notre galaxie, contenant le Système solaire et des
                       centaines de milliards d'étoiles.
@@ -131,9 +122,10 @@
                 </article>
 
                 <article class="card">
-                  <picture>
+                  <picture class="card__img">
                     <source
                       media="(max-width: 600px)"
+                      alt="Trou noir supermassif"
                       srcset="
                         https://images.unsplash.com/photo-1447433819943-74a20887a81e?w=640&auto=format&fit=crop&q=60
                       "
@@ -148,7 +140,7 @@
                   </picture>
                   <div class="card__body">
                     <h3 class="card__title">Supermassive Black Hole</h3>
-                    <p class="card__meta">Black hole</p>
+                    <p class="card__meta black-hole">Black hole</p>
                     <p class="card__text">
                       Le plus grand type de trou noir, des millions à des
                       milliards de masses solaires.
@@ -175,7 +167,7 @@
                   </picture>
                   <div class="card__body">
                     <h3 class="card__title">Blue Supergiant Star</h3>
-                    <p class="card__meta">Star</p>
+                    <p class="card__meta star">Star</p>
                     <p class="card__text">
                       Très chaude, très lumineuse, spectre B0 ou plus tôt.
                     </p>
@@ -201,7 +193,7 @@
                   </picture>
                   <div class="card__body">
                     <h3 class="card__title">Milky Way</h3>
-                    <p class="card__meta">Galaxy</p>
+                    <p class="card__meta galaxy">Galaxy</p>
                     <p class="card__text">
                       La galaxie qui contient notre Système solaire.
                     </p>
@@ -227,7 +219,7 @@
                   </picture>
                   <div class="card__body">
                     <h3 class="card__title">Nebula</h3>
-                    <p class="card__meta">Gas cloud</p>
+                    <p class="card__meta gas-giant">Gas cloud</p>
                     <p class="card__text">
                       Un vaste nuage de gaz et de poussière interstellaires.
                     </p>
@@ -243,8 +235,8 @@
               tabindex="-1"
             >
               <svg
-                width="24"
-                height="24"
+                width="48"
+                height="48"
                 viewBox="0 0 24 24"
                 aria-hidden="true"
               >
@@ -275,13 +267,13 @@
             <button
               class="carousel__control carousel__control--prev"
               aria-label="Voir les éléments précédents"
-              data-target="carousel1-track"
+              data-target="carousel2-track"
               hidden
               tabindex="-1"
             >
               <svg
-                width="24"
-                height="24"
+                width="48"
+                height="48"
                 viewBox="0 0 24 24"
                 aria-hidden="true"
               >
@@ -295,7 +287,7 @@
                 />
               </svg>
             </button>
-            <div class="carousel__viewport" id="carousel1-track" tabindex="0">
+            <div class="carousel__viewport" id="carousel2-track" tabindex="0">
               <div class="carousel__track">
                 <!-- 6 cartes minimum -->
                 <article class="card">
@@ -308,7 +300,7 @@
                     />
                     <img
                       class="card__img"
-                      src="https://images.unsplash.com/photo-1446776811953-b23d57bd21aa?w=480&auto=format&fit=crop&q=60"
+                      src="https://images.unsplash.com/photo-1462331940025-496dfbfc7564?w=480&auto=format&fit=crop&q=60"
                       alt="Lune en quartier"
                       loading="lazy"
                       decoding="async"
@@ -316,7 +308,7 @@
                   </picture>
                   <div class="card__body">
                     <h3 class="card__title">Blue Supergiant Star</h3>
-                    <p class="card__meta">Star</p>
+                    <p class="card__meta star">Star</p>
                     <p class="card__text">
                       Une étoile supergéante bleue est une étoile massive,
                       chaude et très lumineuse.
@@ -335,7 +327,7 @@
                     />
                     <img
                       class="card__img"
-                      src="https://images.unsplash.com/photo-1462332420958-a05d1e002413?w=480&auto=format&fit=crop&q=60"
+                      src="https://images.unsplash.com/photo-1444703686981-a3abbc4d4fe3?w=480&auto=format&fit=crop&q=60"
                       alt="Voie lactée"
                       loading="lazy"
                       decoding="async"
@@ -343,7 +335,7 @@
                   </picture>
                   <div class="card__body">
                     <h3 class="card__title">Milky Way</h3>
-                    <p class="card__meta">Galaxy</p>
+                    <p class="card__meta galaxy">Galaxy</p>
                     <p class="card__text">
                       Notre galaxie, contenant le Système solaire et des
                       centaines de milliards d'étoiles.
@@ -370,7 +362,7 @@
                   </picture>
                   <div class="card__body">
                     <h3 class="card__title">Supermassive Black Hole</h3>
-                    <p class="card__meta">Black hole</p>
+                    <p class="card__meta black-hole">Black hole</p>
                     <p class="card__text">
                       Le plus grand type de trou noir, des millions à des
                       milliards de masses solaires.
@@ -397,7 +389,7 @@
                   </picture>
                   <div class="card__body">
                     <h3 class="card__title">Blue Supergiant Star</h3>
-                    <p class="card__meta">Star</p>
+                    <p class="card__meta star">Star</p>
                     <p class="card__text">
                       Très chaude, très lumineuse, spectre B0 ou plus tôt.
                     </p>
@@ -423,7 +415,7 @@
                   </picture>
                   <div class="card__body">
                     <h3 class="card__title">Milky Way</h3>
-                    <p class="card__meta">Galaxy</p>
+                    <p class="card__meta galaxy">Galaxy</p>
                     <p class="card__text">
                       La galaxie qui contient notre Système solaire.
                     </p>
@@ -449,7 +441,7 @@
                   </picture>
                   <div class="card__body">
                     <h3 class="card__title">Nebula</h3>
-                    <p class="card__meta">Gas cloud</p>
+                    <p class="card__meta gas-giant">Gas cloud</p>
                     <p class="card__text">
                       Un vaste nuage de gaz et de poussière interstellaires.
                     </p>
@@ -461,12 +453,12 @@
             <button
               class="carousel__control carousel__control--next"
               aria-label="Voir les éléments suivants"
-              data-target="carousel1-track"
+              data-target="carousel2-track"
               tabindex="-1"
             >
               <svg
-                width="24"
-                height="24"
+                width="48"
+                height="48"
                 viewBox="0 0 24 24"
                 aria-hidden="true"
               >
@@ -507,19 +499,78 @@
           <h2 id="center-title" class="footer__title">The Galactic center</h2>
           <p class="footer__text">
             Plus de 30 ans après la bataille d'Endor, nous avons su consolider
-            nos forces afin de retrouver notre gloire...
+            nos forces afin de retrouver notre gloire. Les membres de l'Alliance
+            rebelle, devenus la « Résistance » se risque à combattre l'empire
+            réunis sous la bannière du « Premier Ordre ».
           </p>
-          <ul class="footer__social" aria-label="Réseaux sociaux">
+        </section>
+        <section class="footer__social" aria-labelledby="social-title">
+          <ul
+            id="social-title"
+            class="footer__social"
+            aria-label="Réseaux sociaux"
+          >
             <li>
-              <a aria-label="Facebook" href="#" title="Facebook">&#x1F5E8;</a>
+              <a aria-label="Facebook" href="#" title="Facebook">
+                <svg
+                  width="36"
+                  height="36"
+                  viewBox="0 0 24 24"
+                  fill="currentColor"
+                  aria-hidden="true"
+                >
+                  <path
+                    d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"
+                  />
+                </svg>
+              </a>
             </li>
             <li>
-              <a aria-label="Twitter" href="#" title="Twitter">&#x1F426;</a>
+              <a aria-label="Snapchat" href="#" title="Snapchat">
+                <svg
+                  width="36"
+                  height="36"
+                  viewBox="0 -0.5 20 20"
+                  fill="currentColor"
+                  aria-hidden="true"
+                >
+                  <path
+                    d="M334.125531,7419 C332.838531,7419 332.277531,7418.71061 331.183531,7417.92743 C330.193531,7417.21913 329.558531,7416.82957 327.720531,7417.19283 C327.003531,7417.33449 327.017531,7417.26973 326.863531,7416.55333 C326.781531,7416.17591 326.722531,7415.94622 326.582531,7415.92396 C325.089531,7415.69123 324.206531,7415.3472 324.030531,7414.93133 C323.946531,7414.73098 324.046531,7414.57313 324.200531,7414.54682 C326.147531,7414.22303 327.721531,7412.58888 328.404531,7410.97902 C328.406531,7410.97497 328.407531,7410.97092 328.409531,7410.96789 C328.582531,7410.61374 328.616531,7410.30816 328.512531,7410.05924 C328.277531,7409.49867 327.520531,7409.3813 326.977531,7409.16274 C326.603531,7409.01298 325.988531,7408.69728 326.070531,7408.26219 C326.145531,7407.86352 326.784531,7407.61055 327.126531,7407.77245 C327.985531,7408.18023 328.673531,7408.05577 328.879531,7407.86352 C328.869531,7407.66823 328.999531,7407.45675 328.999531,7407.25843 C328.999531,7405.87927 328.651531,7404.16316 329.085531,7403.17963 C330.958531,7398.92984 337.206531,7398.95109 339.069531,7403.17761 C339.503531,7404.16215 339.396531,7405.87927 339.310531,7407.26045 L339.306531,7407.32622 C339.294531,7407.51341 339.283531,7407.69049 339.274531,7407.8625 C339.314531,7407.89994 339.475531,7408.02946 339.804531,7408.04261 C340.083531,7408.03148 340.405531,7407.94042 340.759531,7407.77245 C341.176531,7407.57514 341.927531,7407.87768 341.935531,7408.33099 C341.939531,7408.54247 341.784531,7408.85817 341.021531,7409.16274 C340.480531,7409.37927 339.721531,7409.49867 339.487531,7410.05924 C339.382531,7410.30816 339.416531,7410.61374 339.589531,7410.96688 C339.591531,7410.97092 339.592531,7410.97497 339.594531,7410.97902 C339.647531,7411.1055 340.932531,7414.06923 343.798531,7414.54682 C343.919531,7414.56706 344.006531,7414.67634 343.999531,7414.79979 C343.996531,7414.84431 343.986531,7414.88883 343.967531,7414.93234 C343.792531,7415.34619 342.910531,7415.68921 341.416531,7415.92193 C341.276531,7415.9442 341.217531,7416.17389 341.136531,7416.54929 C341.013531,7417.11997 341.032531,7417.31627 340.278531,7417.16652 C338.460531,7416.80832 337.771531,7417.24139 336.816531,7417.9244 C336.112531,7418.4283 335.316531,7419 334.125531,7419"
+                    transform="translate(-324, -7400)"
+                  />
+                </svg>
+              </a>
             </li>
             <li>
-              <a aria-label="GitHub" href="#" title="GitHub">&#x1F5C3;</a>
+              <a aria-label="Twitter" href="#" title="Twitter">
+                <svg
+                  width="36"
+                  height="36"
+                  viewBox="0 0 24 24"
+                  fill="currentColor"
+                  aria-hidden="true"
+                >
+                  <path
+                    d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"
+                  />
+                </svg>
+              </a>
             </li>
-            <li><a aria-label="RSS" href="#" title="RSS">&#x1F4E8;</a></li>
+            <li>
+              <a aria-label="Instagram" href="#" title="Instagram">
+                <svg
+                  width="36"
+                  height="36"
+                  viewBox="0 0 24 24"
+                  fill="currentColor"
+                  aria-hidden="true"
+                >
+                  <path
+                    d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"
+                  />
+                </svg>
+              </a>
+            </li>
           </ul>
           <p class="footer__copyright">The Galactic center © 2025</p>
         </section>
