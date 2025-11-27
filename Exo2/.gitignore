@@ -1,0 +1,18 @@
+# Node / tooling (optional)
+node_modules/
+dist/
+build/
+*.log
+
+# Environment
+.env*
+
+# OS/Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Site artifacts
+coverage/
+*.tmp
